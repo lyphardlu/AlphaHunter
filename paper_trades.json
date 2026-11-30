@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-29T17:24:39Z",
+  "updated_at": "2026-11-30T02:03:54Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -108,7 +108,8 @@
     "8sAxwsNzhRj6LF5npy1HtPir94TzSgP1QaczUmGcpump",
     "FnCCH9Jcm6wiaRJmQYzVAuMk5FkHZkwtXxxaH3V2yehR",
     "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump",
-    "9nHXX4nT7pMcsK7giozxpvuAx7h2pRYxJFXEBdSTpump"
+    "9nHXX4nT7pMcsK7giozxpvuAx7h2pRYxJFXEBdSTpump",
+    "AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump"
   ],
   "positions": [
     {
@@ -2345,12 +2346,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-11-29T17:24:17Z",
       "entry_at": "2026-11-29T17:24:17Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 63216.92,
       "entry_price_usd": 6.721e-05,
       "quantity": 148787.38282993602,
       "quote_status": "ok",
       "last_price_usd": 6.721e-05,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-11-30T02:03:48Z",
+      "exit_price_usd": 1.647e-06,
+      "realized_pnl_usd": -9.754947,
+      "realized_return_percent": -97.5495
+    },
+    {
+      "trade_id": "2026-11-30T02:03:48Z|AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump",
+      "address": "AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump",
+      "name": "Porncoin",
+      "symbol": "PNC",
+      "invested_usd": 10.0,
+      "scan_at": "2026-11-30T02:03:48Z",
+      "entry_at": "2026-11-30T02:03:48Z",
+      "status": "open",
+      "scan_market_cap_usd": 88668.83,
+      "entry_price_usd": 8.637e-05,
+      "quantity": 115780.94245687159,
+      "quote_status": "ok",
+      "last_price_usd": 8.637e-05,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
