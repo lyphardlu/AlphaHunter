@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-30T02:03:54Z",
+  "updated_at": "2026-11-30T21:55:29Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -109,7 +109,8 @@
     "FnCCH9Jcm6wiaRJmQYzVAuMk5FkHZkwtXxxaH3V2yehR",
     "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump",
     "9nHXX4nT7pMcsK7giozxpvuAx7h2pRYxJFXEBdSTpump",
-    "AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump"
+    "AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump",
+    "4LaA8HknpqJRG67dgEcBu8133E4S5By7pHRvL65K7fyr"
   ],
   "positions": [
     {
@@ -2367,12 +2368,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-11-30T02:03:48Z",
       "entry_at": "2026-11-30T02:03:48Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 88668.83,
       "entry_price_usd": 8.637e-05,
       "quantity": 115780.94245687159,
       "quote_status": "ok",
       "last_price_usd": 8.637e-05,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-11-30T21:55:25Z",
+      "exit_price_usd": 1.592e-06,
+      "realized_pnl_usd": -9.815677,
+      "realized_return_percent": -98.1568
+    },
+    {
+      "trade_id": "2026-11-30T21:55:25Z|4LaA8HknpqJRG67dgEcBu8133E4S5By7pHRvL65K7fyr",
+      "address": "4LaA8HknpqJRG67dgEcBu8133E4S5By7pHRvL65K7fyr",
+      "name": "geeg",
+      "symbol": "geeg",
+      "invested_usd": 10.0,
+      "scan_at": "2026-11-30T21:55:25Z",
+      "entry_at": "2026-11-30T21:55:25Z",
+      "status": "open",
+      "scan_market_cap_usd": 180975.46,
+      "entry_price_usd": 0.0002284,
+      "quantity": 43782.83712784589,
+      "quote_status": "ok",
+      "last_price_usd": 0.0002284,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
