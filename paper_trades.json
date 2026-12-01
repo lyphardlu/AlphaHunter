@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-30T21:55:29Z",
+  "updated_at": "2026-12-01T09:27:27Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -110,7 +110,8 @@
     "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump",
     "9nHXX4nT7pMcsK7giozxpvuAx7h2pRYxJFXEBdSTpump",
     "AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump",
-    "4LaA8HknpqJRG67dgEcBu8133E4S5By7pHRvL65K7fyr"
+    "4LaA8HknpqJRG67dgEcBu8133E4S5By7pHRvL65K7fyr",
+    "CB77jJzxnghnWsXwfzJ5Z5sxUQNoS2RQ19A75WUGpump"
   ],
   "positions": [
     {
@@ -2389,12 +2390,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-11-30T21:55:25Z",
       "entry_at": "2026-11-30T21:55:25Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 180975.46,
       "entry_price_usd": 0.0002284,
       "quantity": 43782.83712784589,
       "quote_status": "ok",
       "last_price_usd": 0.0002284,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-01T09:27:22Z",
+      "exit_price_usd": 1.165e-07,
+      "realized_pnl_usd": -9.994899,
+      "realized_return_percent": -99.949
+    },
+    {
+      "trade_id": "2026-12-01T09:27:22Z|CB77jJzxnghnWsXwfzJ5Z5sxUQNoS2RQ19A75WUGpump",
+      "address": "CB77jJzxnghnWsXwfzJ5Z5sxUQNoS2RQ19A75WUGpump",
+      "name": "Lagtimus",
+      "symbol": "LAGTIMUS",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-01T09:27:22Z",
+      "entry_at": "2026-12-01T09:27:22Z",
+      "status": "open",
+      "scan_market_cap_usd": 76459.17,
+      "entry_price_usd": 7.61e-05,
+      "quantity": 131406.0446780552,
+      "quote_status": "ok",
+      "last_price_usd": 7.61e-05,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
