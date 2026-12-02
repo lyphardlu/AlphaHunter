@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-01T09:27:27Z",
+  "updated_at": "2026-12-02T06:30:14Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -111,7 +111,8 @@
     "9nHXX4nT7pMcsK7giozxpvuAx7h2pRYxJFXEBdSTpump",
     "AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump",
     "4LaA8HknpqJRG67dgEcBu8133E4S5By7pHRvL65K7fyr",
-    "CB77jJzxnghnWsXwfzJ5Z5sxUQNoS2RQ19A75WUGpump"
+    "CB77jJzxnghnWsXwfzJ5Z5sxUQNoS2RQ19A75WUGpump",
+    "2qQReBaWZmWmTSXduqUiZdvoMyR96Hh7dUdLWLu2yomj"
   ],
   "positions": [
     {
@@ -2411,12 +2412,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-01T09:27:22Z",
       "entry_at": "2026-12-01T09:27:22Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 76459.17,
       "entry_price_usd": 7.61e-05,
       "quantity": 131406.0446780552,
       "quote_status": "ok",
       "last_price_usd": 7.61e-05,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-02T06:29:53Z",
+      "exit_price_usd": 1.407e-06,
+      "realized_pnl_usd": -9.815112,
+      "realized_return_percent": -98.1511
+    },
+    {
+      "trade_id": "2026-12-02T06:29:53Z|2qQReBaWZmWmTSXduqUiZdvoMyR96Hh7dUdLWLu2yomj",
+      "address": "2qQReBaWZmWmTSXduqUiZdvoMyR96Hh7dUdLWLu2yomj",
+      "name": "人生就像滚雪球最重要的是发现很湿的雪和很长的坡",
+      "symbol": "雪球",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-02T06:29:53Z",
+      "entry_at": "2026-12-02T06:29:53Z",
+      "status": "open",
+      "scan_market_cap_usd": 168020.73,
+      "entry_price_usd": 0.0001784,
+      "quantity": 56053.81165919283,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001784,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
