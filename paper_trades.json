@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-02T06:30:14Z",
+  "updated_at": "2026-12-02T16:16:55Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -112,7 +112,8 @@
     "AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump",
     "4LaA8HknpqJRG67dgEcBu8133E4S5By7pHRvL65K7fyr",
     "CB77jJzxnghnWsXwfzJ5Z5sxUQNoS2RQ19A75WUGpump",
-    "2qQReBaWZmWmTSXduqUiZdvoMyR96Hh7dUdLWLu2yomj"
+    "2qQReBaWZmWmTSXduqUiZdvoMyR96Hh7dUdLWLu2yomj",
+    "ktN5JYyso3bJ4bpaUBhXaWnMS6uueom3LDwxfcxd51C"
   ],
   "positions": [
     {
@@ -2433,12 +2434,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-02T06:29:53Z",
       "entry_at": "2026-12-02T06:29:53Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 168020.73,
       "entry_price_usd": 0.0001784,
       "quantity": 56053.81165919283,
       "quote_status": "ok",
       "last_price_usd": 0.0001784,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-02T16:16:53Z",
+      "exit_price_usd": 3.852e-05,
+      "realized_pnl_usd": -7.840807,
+      "realized_return_percent": -78.4081
+    },
+    {
+      "trade_id": "2026-12-02T16:16:53Z|ktN5JYyso3bJ4bpaUBhXaWnMS6uueom3LDwxfcxd51C",
+      "address": "ktN5JYyso3bJ4bpaUBhXaWnMS6uueom3LDwxfcxd51C",
+      "name": "AICOIN",
+      "symbol": "AICOIN",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-02T16:16:53Z",
+      "entry_at": "2026-12-02T16:16:53Z",
+      "status": "open",
+      "scan_market_cap_usd": 126175.55,
+      "entry_price_usd": 0.0001302,
+      "quantity": 76804.91551459294,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001302,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
