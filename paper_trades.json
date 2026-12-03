@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-02T16:16:55Z",
+  "updated_at": "2026-12-03T10:56:44Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -113,7 +113,8 @@
     "4LaA8HknpqJRG67dgEcBu8133E4S5By7pHRvL65K7fyr",
     "CB77jJzxnghnWsXwfzJ5Z5sxUQNoS2RQ19A75WUGpump",
     "2qQReBaWZmWmTSXduqUiZdvoMyR96Hh7dUdLWLu2yomj",
-    "ktN5JYyso3bJ4bpaUBhXaWnMS6uueom3LDwxfcxd51C"
+    "ktN5JYyso3bJ4bpaUBhXaWnMS6uueom3LDwxfcxd51C",
+    "958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump"
   ],
   "positions": [
     {
@@ -2455,12 +2456,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-02T16:16:53Z",
       "entry_at": "2026-12-02T16:16:53Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 126175.55,
       "entry_price_usd": 0.0001302,
       "quantity": 76804.91551459294,
       "quote_status": "ok",
       "last_price_usd": 0.0001302,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-03T10:56:42Z",
+      "exit_price_usd": 0.0001125,
+      "realized_pnl_usd": -1.359447,
+      "realized_return_percent": -13.5945
+    },
+    {
+      "trade_id": "2026-12-03T10:56:42Z|958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump",
+      "address": "958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump",
+      "name": "Kazunon",
+      "symbol": "KAZUNON",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-03T10:56:42Z",
+      "entry_at": "2026-12-03T10:56:42Z",
+      "status": "open",
+      "scan_market_cap_usd": 186319.28,
+      "entry_price_usd": 0.0001987,
+      "quantity": 50327.12632108707,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001987,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
