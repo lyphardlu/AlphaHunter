@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-03T20:36:55Z",
+  "updated_at": "2026-12-04T17:41:22Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -115,7 +115,8 @@
     "2qQReBaWZmWmTSXduqUiZdvoMyR96Hh7dUdLWLu2yomj",
     "ktN5JYyso3bJ4bpaUBhXaWnMS6uueom3LDwxfcxd51C",
     "958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump",
-    "D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump"
+    "D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump",
+    "BRV7KoxvePv2z3TkLKPZjvpycCqGif6VNKn3qzrpump"
   ],
   "positions": [
     {
@@ -2499,12 +2500,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-03T20:36:47Z",
       "entry_at": "2026-12-03T20:36:47Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 187858.4,
       "entry_price_usd": 0.0001994,
       "quantity": 50150.451354062185,
       "quote_status": "ok",
       "last_price_usd": 0.0001994,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-04T17:41:01Z",
+      "exit_price_usd": 1.29e-06,
+      "realized_pnl_usd": -9.935306,
+      "realized_return_percent": -99.3531
+    },
+    {
+      "trade_id": "2026-12-04T17:41:01Z|BRV7KoxvePv2z3TkLKPZjvpycCqGif6VNKn3qzrpump",
+      "address": "BRV7KoxvePv2z3TkLKPZjvpycCqGif6VNKn3qzrpump",
+      "name": "Hehe Cat",
+      "symbol": "HEHE",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-04T17:41:01Z",
+      "entry_at": "2026-12-04T17:41:01Z",
+      "status": "open",
+      "scan_market_cap_usd": 113720.04,
+      "entry_price_usd": 0.0001115,
+      "quantity": 89686.09865470852,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001115,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
