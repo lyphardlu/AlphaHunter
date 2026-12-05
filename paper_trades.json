@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-04T17:41:22Z",
+  "updated_at": "2026-12-05T02:32:59Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -116,7 +116,8 @@
     "ktN5JYyso3bJ4bpaUBhXaWnMS6uueom3LDwxfcxd51C",
     "958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump",
     "D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump",
-    "BRV7KoxvePv2z3TkLKPZjvpycCqGif6VNKn3qzrpump"
+    "BRV7KoxvePv2z3TkLKPZjvpycCqGif6VNKn3qzrpump",
+    "C9cV3uiztAp8F6PMf9p93ZBz554t5kYt7KYYtQhpump"
   ],
   "positions": [
     {
@@ -2521,12 +2522,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-04T17:41:01Z",
       "entry_at": "2026-12-04T17:41:01Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 113720.04,
       "entry_price_usd": 0.0001115,
       "quantity": 89686.09865470852,
       "quote_status": "ok",
       "last_price_usd": 0.0001115,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-05T02:32:33Z",
+      "exit_price_usd": 1.259e-06,
+      "realized_pnl_usd": -9.887085,
+      "realized_return_percent": -98.8709
+    },
+    {
+      "trade_id": "2026-12-05T02:32:33Z|C9cV3uiztAp8F6PMf9p93ZBz554t5kYt7KYYtQhpump",
+      "address": "C9cV3uiztAp8F6PMf9p93ZBz554t5kYt7KYYtQhpump",
+      "name": "QRL",
+      "symbol": "QRL",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-05T02:32:33Z",
+      "entry_at": "2026-12-05T02:32:33Z",
+      "status": "open",
+      "scan_market_cap_usd": 114805.67,
+      "entry_price_usd": 0.000115,
+      "quantity": 86956.52173913043,
+      "quote_status": "ok",
+      "last_price_usd": 0.000115,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
