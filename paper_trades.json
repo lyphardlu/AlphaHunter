@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-05T02:32:59Z",
+  "updated_at": "2026-12-05T17:42:53Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -117,7 +117,8 @@
     "958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump",
     "D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump",
     "BRV7KoxvePv2z3TkLKPZjvpycCqGif6VNKn3qzrpump",
-    "C9cV3uiztAp8F6PMf9p93ZBz554t5kYt7KYYtQhpump"
+    "C9cV3uiztAp8F6PMf9p93ZBz554t5kYt7KYYtQhpump",
+    "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump"
   ],
   "positions": [
     {
@@ -2543,12 +2544,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-05T02:32:33Z",
       "entry_at": "2026-12-05T02:32:33Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 114805.67,
       "entry_price_usd": 0.000115,
       "quantity": 86956.52173913043,
       "quote_status": "ok",
       "last_price_usd": 0.000115,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-05T17:42:32Z",
+      "exit_price_usd": 2.194e-06,
+      "realized_pnl_usd": -9.809217,
+      "realized_return_percent": -98.0922
+    },
+    {
+      "trade_id": "2026-12-05T17:42:32Z|2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump",
+      "address": "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump",
+      "name": "Quantum Stonk",
+      "symbol": "QUANTONK",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-05T17:42:32Z",
+      "entry_at": "2026-12-05T17:42:32Z",
+      "status": "open",
+      "scan_market_cap_usd": 143886.67,
+      "entry_price_usd": 0.0001464,
+      "quantity": 68306.01092896174,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001464,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
