@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-05T17:42:53Z",
+  "updated_at": "2026-12-06T01:49:06Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -118,7 +118,8 @@
     "D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump",
     "BRV7KoxvePv2z3TkLKPZjvpycCqGif6VNKn3qzrpump",
     "C9cV3uiztAp8F6PMf9p93ZBz554t5kYt7KYYtQhpump",
-    "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump"
+    "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump",
+    "Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump"
   ],
   "positions": [
     {
@@ -2565,12 +2566,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-05T17:42:32Z",
       "entry_at": "2026-12-05T17:42:32Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 143886.67,
       "entry_price_usd": 0.0001464,
       "quantity": 68306.01092896174,
       "quote_status": "ok",
       "last_price_usd": 0.0001464,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-06T01:48:57Z",
+      "exit_price_usd": 0.0003877,
+      "realized_pnl_usd": 16.48224,
+      "realized_return_percent": 164.8224
+    },
+    {
+      "trade_id": "2026-12-06T01:48:57Z|Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump",
+      "address": "Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump",
+      "name": "P=syop",
+      "symbol": "P=syop",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-06T01:48:57Z",
+      "entry_at": "2026-12-06T01:48:57Z",
+      "status": "open",
+      "scan_market_cap_usd": 92856.52,
+      "entry_price_usd": 9.256e-05,
+      "quantity": 108038.029386344,
+      "quote_status": "ok",
+      "last_price_usd": 9.256e-05,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
