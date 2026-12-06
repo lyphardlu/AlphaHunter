@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-06T01:49:06Z",
+  "updated_at": "2026-12-06T17:38:16Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -119,7 +119,8 @@
     "BRV7KoxvePv2z3TkLKPZjvpycCqGif6VNKn3qzrpump",
     "C9cV3uiztAp8F6PMf9p93ZBz554t5kYt7KYYtQhpump",
     "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump",
-    "Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump"
+    "Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump",
+    "RwjrETgDbuxJDVYU2nPwRimAsmKeQ5ydfki7PitLLt6"
   ],
   "positions": [
     {
@@ -2587,12 +2588,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-06T01:48:57Z",
       "entry_at": "2026-12-06T01:48:57Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 92856.52,
       "entry_price_usd": 9.256e-05,
       "quantity": 108038.029386344,
       "quote_status": "ok",
       "last_price_usd": 9.256e-05,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-06T17:37:54Z",
+      "exit_price_usd": 1.38e-06,
+      "realized_pnl_usd": -9.850908,
+      "realized_return_percent": -98.5091
+    },
+    {
+      "trade_id": "2026-12-06T17:37:54Z|RwjrETgDbuxJDVYU2nPwRimAsmKeQ5ydfki7PitLLt6",
+      "address": "RwjrETgDbuxJDVYU2nPwRimAsmKeQ5ydfki7PitLLt6",
+      "name": "Nasduck",
+      "symbol": "Nasduck",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-06T17:37:54Z",
+      "entry_at": "2026-12-06T17:37:54Z",
+      "status": "open",
+      "scan_market_cap_usd": 89166.59,
+      "entry_price_usd": 8.899e-05,
+      "quantity": 112372.17664906169,
+      "quote_status": "ok",
+      "last_price_usd": 8.899e-05,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
