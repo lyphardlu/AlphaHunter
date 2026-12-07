@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-06T17:38:16Z",
+  "updated_at": "2026-12-07T01:57:21Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -120,7 +120,8 @@
     "C9cV3uiztAp8F6PMf9p93ZBz554t5kYt7KYYtQhpump",
     "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump",
     "Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump",
-    "RwjrETgDbuxJDVYU2nPwRimAsmKeQ5ydfki7PitLLt6"
+    "RwjrETgDbuxJDVYU2nPwRimAsmKeQ5ydfki7PitLLt6",
+    "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump"
   ],
   "positions": [
     {
@@ -2609,12 +2610,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-06T17:37:54Z",
       "entry_at": "2026-12-06T17:37:54Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 89166.59,
       "entry_price_usd": 8.899e-05,
       "quantity": 112372.17664906169,
       "quote_status": "ok",
       "last_price_usd": 8.899e-05,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-07T01:57:14Z",
+      "exit_price_usd": 9.818e-05,
+      "realized_pnl_usd": 1.0327,
+      "realized_return_percent": 10.327
+    },
+    {
+      "trade_id": "2026-12-07T01:57:14Z|FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
+      "address": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
+      "name": "New York Slut Exchange",
+      "symbol": "NYSE",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-07T01:57:14Z",
+      "entry_at": "2026-12-07T01:57:14Z",
+      "status": "open",
+      "scan_market_cap_usd": 143121.35,
+      "entry_price_usd": 0.0001406,
+      "quantity": 71123.75533428165,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001406,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
