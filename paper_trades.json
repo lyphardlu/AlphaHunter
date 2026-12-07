@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-07T01:57:21Z",
+  "updated_at": "2026-12-07T22:26:51Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -121,7 +121,8 @@
     "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump",
     "Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump",
     "RwjrETgDbuxJDVYU2nPwRimAsmKeQ5ydfki7PitLLt6",
-    "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump"
+    "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
+    "DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump"
   ],
   "positions": [
     {
@@ -2631,12 +2632,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-07T01:57:14Z",
       "entry_at": "2026-12-07T01:57:14Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 143121.35,
       "entry_price_usd": 0.0001406,
       "quantity": 71123.75533428165,
       "quote_status": "ok",
       "last_price_usd": 0.0001406,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-07T22:26:25Z",
+      "exit_price_usd": 1.301e-06,
+      "realized_pnl_usd": -9.907468,
+      "realized_return_percent": -99.0747
+    },
+    {
+      "trade_id": "2026-12-07T22:26:25Z|DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump",
+      "address": "DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump",
+      "name": "one life, its worth an attempt",
+      "symbol": "WORTH",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-07T22:26:25Z",
+      "entry_at": "2026-12-07T22:26:25Z",
+      "status": "open",
+      "scan_market_cap_usd": 98248.52,
+      "entry_price_usd": 9.895e-05,
+      "quantity": 101061.14199090449,
+      "quote_status": "ok",
+      "last_price_usd": 9.895e-05,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
