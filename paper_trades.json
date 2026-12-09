@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-08T21:07:13Z",
+  "updated_at": "2026-12-09T04:55:49Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -124,7 +124,8 @@
     "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
     "DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump",
     "6wUGzbVFgwVhB3ujbTBLFb2AboveJWkrjELND8VqGBFr",
-    "WJWUf9GE2Y3GAM3pvX5qXaXrnWWxtuLJzzTv76opump"
+    "WJWUf9GE2Y3GAM3pvX5qXaXrnWWxtuLJzzTv76opump",
+    "ZYq1ZfVmXN27fcUD2bprFG5DTLcfYVQUnDBUToGpump"
   ],
   "positions": [
     {
@@ -2697,12 +2698,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-08T21:06:45Z",
       "entry_at": "2026-12-08T21:06:45Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 141055.66,
       "entry_price_usd": 0.0001459,
       "quantity": 68540.09595613433,
       "quote_status": "ok",
       "last_price_usd": 0.0001459,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-09T04:55:37Z",
+      "exit_price_usd": 0.0001823,
+      "realized_pnl_usd": 2.494859,
+      "realized_return_percent": 24.9486
+    },
+    {
+      "trade_id": "2026-12-09T04:55:37Z|ZYq1ZfVmXN27fcUD2bprFG5DTLcfYVQUnDBUToGpump",
+      "address": "ZYq1ZfVmXN27fcUD2bprFG5DTLcfYVQUnDBUToGpump",
+      "name": "Horse on a Tree",
+      "symbol": "TREEHORSE",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-09T04:55:37Z",
+      "entry_at": "2026-12-09T04:55:37Z",
+      "status": "open",
+      "scan_market_cap_usd": 190774.08,
+      "entry_price_usd": 0.0002016,
+      "quantity": 49603.17460317461,
+      "quote_status": "ok",
+      "last_price_usd": 0.0002016,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
