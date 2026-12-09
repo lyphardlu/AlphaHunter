@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-09T04:55:49Z",
+  "updated_at": "2026-12-09T23:52:29Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -125,7 +125,8 @@
     "DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump",
     "6wUGzbVFgwVhB3ujbTBLFb2AboveJWkrjELND8VqGBFr",
     "WJWUf9GE2Y3GAM3pvX5qXaXrnWWxtuLJzzTv76opump",
-    "ZYq1ZfVmXN27fcUD2bprFG5DTLcfYVQUnDBUToGpump"
+    "ZYq1ZfVmXN27fcUD2bprFG5DTLcfYVQUnDBUToGpump",
+    "GABCTXA7oYhbcEK1QXwk64aVkR8wPgMdnR4av8HTpump"
   ],
   "positions": [
     {
@@ -2719,12 +2720,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-09T04:55:37Z",
       "entry_at": "2026-12-09T04:55:37Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 190774.08,
       "entry_price_usd": 0.0002016,
       "quantity": 49603.17460317461,
       "quote_status": "ok",
       "last_price_usd": 0.0002016,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-09T23:52:08Z",
+      "exit_price_usd": 1.351e-06,
+      "realized_pnl_usd": -9.932986,
+      "realized_return_percent": -99.3299
+    },
+    {
+      "trade_id": "2026-12-09T23:52:08Z|GABCTXA7oYhbcEK1QXwk64aVkR8wPgMdnR4av8HTpump",
+      "address": "GABCTXA7oYhbcEK1QXwk64aVkR8wPgMdnR4av8HTpump",
+      "name": "Satoshit Coin",
+      "symbol": "SATOSHIT",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-09T23:52:08Z",
+      "entry_at": "2026-12-09T23:52:08Z",
+      "status": "open",
+      "scan_market_cap_usd": 99495.79,
+      "entry_price_usd": 0.0001028,
+      "quantity": 97276.26459143969,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001028,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
