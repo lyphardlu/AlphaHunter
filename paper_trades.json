@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-11T02:17:46Z",
+  "updated_at": "2026-12-11T10:27:53Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -128,7 +128,8 @@
     "ZYq1ZfVmXN27fcUD2bprFG5DTLcfYVQUnDBUToGpump",
     "GABCTXA7oYhbcEK1QXwk64aVkR8wPgMdnR4av8HTpump",
     "9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump",
-    "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump"
+    "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump",
+    "HQdEH7nGsKotFFj2jUjJAX2bsBJTALk1LLWMEBV17y6Y"
   ],
   "positions": [
     {
@@ -2785,12 +2786,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-11T02:17:25Z",
       "entry_at": "2026-12-11T02:17:25Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 134545.98,
       "entry_price_usd": 0.0001353,
       "quantity": 73909.83000739098,
       "quote_status": "ok",
       "last_price_usd": 0.0001353,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-11T10:27:50Z",
+      "exit_price_usd": 1.11e-06,
+      "realized_pnl_usd": -9.91796,
+      "realized_return_percent": -99.1796
+    },
+    {
+      "trade_id": "2026-12-11T10:27:50Z|HQdEH7nGsKotFFj2jUjJAX2bsBJTALk1LLWMEBV17y6Y",
+      "address": "HQdEH7nGsKotFFj2jUjJAX2bsBJTALk1LLWMEBV17y6Y",
+      "name": "Justice for punch",
+      "symbol": "パンチ",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-11T10:27:50Z",
+      "entry_at": "2026-12-11T10:27:50Z",
+      "status": "open",
+      "scan_market_cap_usd": 147866.76,
+      "entry_price_usd": 0.0001447,
+      "quantity": 69108.5003455425,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001447,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
