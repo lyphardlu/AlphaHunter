@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-10T08:55:21Z",
+  "updated_at": "2026-12-11T02:17:46Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -127,7 +127,8 @@
     "WJWUf9GE2Y3GAM3pvX5qXaXrnWWxtuLJzzTv76opump",
     "ZYq1ZfVmXN27fcUD2bprFG5DTLcfYVQUnDBUToGpump",
     "GABCTXA7oYhbcEK1QXwk64aVkR8wPgMdnR4av8HTpump",
-    "9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump"
+    "9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump",
+    "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump"
   ],
   "positions": [
     {
@@ -2763,12 +2764,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-10T08:55:19Z",
       "entry_at": "2026-12-10T08:55:19Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 164907.21,
       "entry_price_usd": 0.0001673,
       "quantity": 59772.863120143455,
       "quote_status": "ok",
       "last_price_usd": 0.0001673,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-11T02:17:25Z",
+      "exit_price_usd": 1.319e-06,
+      "realized_pnl_usd": -9.92116,
+      "realized_return_percent": -99.2116
+    },
+    {
+      "trade_id": "2026-12-11T02:17:25Z|4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump",
+      "address": "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump",
+      "name": "Anime Bitcoin",
+      "symbol": "ABTC",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-11T02:17:25Z",
+      "entry_at": "2026-12-11T02:17:25Z",
+      "status": "open",
+      "scan_market_cap_usd": 134545.98,
+      "entry_price_usd": 0.0001353,
+      "quantity": 73909.83000739098,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001353,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
