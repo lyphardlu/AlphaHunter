@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-12T02:06:52Z",
+  "updated_at": "2026-12-12T10:39:20Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -130,7 +130,8 @@
     "9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump",
     "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump",
     "HQdEH7nGsKotFFj2jUjJAX2bsBJTALk1LLWMEBV17y6Y",
-    "3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump"
+    "3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump",
+    "GhdXQrAcbk1Uyvye7da4thv8Ym3YZr6wqo7a1hKt8wth"
   ],
   "positions": [
     {
@@ -2829,12 +2830,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-12T02:06:30Z",
       "entry_at": "2026-12-12T02:06:30Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 181205.4,
       "entry_price_usd": 0.0001804,
       "quantity": 55432.37250554324,
       "quote_status": "ok",
       "last_price_usd": 0.0001804,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-12T10:38:59Z",
+      "exit_price_usd": 1.126e-06,
+      "realized_pnl_usd": -9.937583,
+      "realized_return_percent": -99.3758
+    },
+    {
+      "trade_id": "2026-12-12T10:38:59Z|GhdXQrAcbk1Uyvye7da4thv8Ym3YZr6wqo7a1hKt8wth",
+      "address": "GhdXQrAcbk1Uyvye7da4thv8Ym3YZr6wqo7a1hKt8wth",
+      "name": "Xai",
+      "symbol": "XAI",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-12T10:38:59Z",
+      "entry_at": "2026-12-12T10:38:59Z",
+      "status": "open",
+      "scan_market_cap_usd": 57535.26,
+      "entry_price_usd": 5.746e-05,
+      "quantity": 174034.11068569438,
+      "quote_status": "ok",
+      "last_price_usd": 5.746e-05,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
