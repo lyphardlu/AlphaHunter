@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-12T10:39:20Z",
+  "updated_at": "2026-12-13T00:50:10Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -131,7 +131,8 @@
     "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump",
     "HQdEH7nGsKotFFj2jUjJAX2bsBJTALk1LLWMEBV17y6Y",
     "3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump",
-    "GhdXQrAcbk1Uyvye7da4thv8Ym3YZr6wqo7a1hKt8wth"
+    "GhdXQrAcbk1Uyvye7da4thv8Ym3YZr6wqo7a1hKt8wth",
+    "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump"
   ],
   "positions": [
     {
@@ -2851,12 +2852,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-12T10:38:59Z",
       "entry_at": "2026-12-12T10:38:59Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 57535.26,
       "entry_price_usd": 5.746e-05,
       "quantity": 174034.11068569438,
       "quote_status": "ok",
       "last_price_usd": 5.746e-05,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-13T00:50:04Z",
+      "exit_price_usd": 0.000103,
+      "realized_pnl_usd": 7.925513,
+      "realized_return_percent": 79.2551
+    },
+    {
+      "trade_id": "2026-12-13T00:50:04Z|jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump",
+      "address": "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump",
+      "name": "Milo in Uncle Mode",
+      "symbol": "UNCLEMILO",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-13T00:50:04Z",
+      "entry_at": "2026-12-13T00:50:04Z",
+      "status": "open",
+      "scan_market_cap_usd": 183366.59,
+      "entry_price_usd": 0.0001836,
+      "quantity": 54466.23093681918,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001836,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
