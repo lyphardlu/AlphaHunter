@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-14T00:28:05Z",
+  "updated_at": "2026-12-14T09:02:03Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -133,7 +133,8 @@
     "3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump",
     "GhdXQrAcbk1Uyvye7da4thv8Ym3YZr6wqo7a1hKt8wth",
     "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump",
-    "3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump"
+    "3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump",
+    "53TMfDM6SYqFqhn6sU4qmmXBHV9Hg69w1zt8VVeqJiwm"
   ],
   "positions": [
     {
@@ -2895,12 +2896,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-14T00:27:41Z",
       "entry_at": "2026-12-14T00:27:41Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 169677.34,
       "entry_price_usd": 0.0001659,
       "quantity": 60277.27546714889,
       "quote_status": "ok",
       "last_price_usd": 0.0001659,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-14T09:01:42Z",
+      "exit_price_usd": 1.814e-06,
+      "realized_pnl_usd": -9.890657,
+      "realized_return_percent": -98.9066
+    },
+    {
+      "trade_id": "2026-12-14T09:01:42Z|53TMfDM6SYqFqhn6sU4qmmXBHV9Hg69w1zt8VVeqJiwm",
+      "address": "53TMfDM6SYqFqhn6sU4qmmXBHV9Hg69w1zt8VVeqJiwm",
+      "name": "Google Cat",
+      "symbol": "GCAT",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-14T09:01:42Z",
+      "entry_at": "2026-12-14T09:01:42Z",
+      "status": "open",
+      "scan_market_cap_usd": 125060.82,
+      "entry_price_usd": 0.0001252,
+      "quantity": 79872.20447284344,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001252,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
