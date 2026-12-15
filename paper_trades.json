@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-15T06:02:29Z",
+  "updated_at": "2026-12-15T15:00:45Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -135,7 +135,8 @@
     "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump",
     "3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump",
     "53TMfDM6SYqFqhn6sU4qmmXBHV9Hg69w1zt8VVeqJiwm",
-    "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump"
+    "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
+    "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump"
   ],
   "positions": [
     {
@@ -2939,12 +2940,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-15T06:02:26Z",
       "entry_at": "2026-12-15T06:02:26Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 137723.92,
       "entry_price_usd": 0.0001359,
       "quantity": 73583.51729212656,
       "quote_status": "ok",
       "last_price_usd": 0.0001359,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-15T15:00:27Z",
+      "exit_price_usd": 1.193e-06,
+      "realized_pnl_usd": -9.912215,
+      "realized_return_percent": -99.1221
+    },
+    {
+      "trade_id": "2026-12-15T15:00:27Z|DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
+      "address": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
+      "name": "Butthole Intelligence",
+      "symbol": "BI",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-15T15:00:27Z",
+      "entry_at": "2026-12-15T15:00:27Z",
+      "status": "open",
+      "scan_market_cap_usd": 93110.73,
+      "entry_price_usd": 9.432e-05,
+      "quantity": 106022.05258693808,
+      "quote_status": "ok",
+      "last_price_usd": 9.432e-05,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
