@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-14T09:02:03Z",
+  "updated_at": "2026-12-15T06:02:29Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -134,7 +134,8 @@
     "GhdXQrAcbk1Uyvye7da4thv8Ym3YZr6wqo7a1hKt8wth",
     "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump",
     "3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump",
-    "53TMfDM6SYqFqhn6sU4qmmXBHV9Hg69w1zt8VVeqJiwm"
+    "53TMfDM6SYqFqhn6sU4qmmXBHV9Hg69w1zt8VVeqJiwm",
+    "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump"
   ],
   "positions": [
     {
@@ -2917,12 +2918,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-14T09:01:42Z",
       "entry_at": "2026-12-14T09:01:42Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 125060.82,
       "entry_price_usd": 0.0001252,
       "quantity": 79872.20447284344,
       "quote_status": "ok",
       "last_price_usd": 0.0001252,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-15T06:02:26Z",
+      "exit_price_usd": 0.000121,
+      "realized_pnl_usd": -0.335463,
+      "realized_return_percent": -3.3546
+    },
+    {
+      "trade_id": "2026-12-15T06:02:26Z|E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
+      "address": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
+      "name": "We are all frens",
+      "symbol": "FRENS",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-15T06:02:26Z",
+      "entry_at": "2026-12-15T06:02:26Z",
+      "status": "open",
+      "scan_market_cap_usd": 137723.92,
+      "entry_price_usd": 0.0001359,
+      "quantity": 73583.51729212656,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001359,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
