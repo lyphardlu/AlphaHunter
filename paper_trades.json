@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T04:04:25Z",
+  "updated_at": "2026-12-16T09:15:14Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -137,7 +137,8 @@
     "53TMfDM6SYqFqhn6sU4qmmXBHV9Hg69w1zt8VVeqJiwm",
     "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
     "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
-    "3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump"
+    "3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump",
+    "4qmKtywyDHjJFHmRWekQRdgStPPSwLnw3uDdWXBUGWgc"
   ],
   "positions": [
     {
@@ -2983,12 +2984,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-16T04:04:22Z",
       "entry_at": "2026-12-16T04:04:22Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 153839.04,
       "entry_price_usd": 0.0001535,
       "quantity": 65146.579804560264,
       "quote_status": "ok",
       "last_price_usd": 0.0001535,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-16T09:15:12Z",
+      "exit_price_usd": 1.132e-06,
+      "realized_pnl_usd": -9.926254,
+      "realized_return_percent": -99.2625
+    },
+    {
+      "trade_id": "2026-12-16T09:15:12Z|4qmKtywyDHjJFHmRWekQRdgStPPSwLnw3uDdWXBUGWgc",
+      "address": "4qmKtywyDHjJFHmRWekQRdgStPPSwLnw3uDdWXBUGWgc",
+      "name": "Achi",
+      "symbol": "Achi",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-16T09:15:12Z",
+      "entry_at": "2026-12-16T09:15:12Z",
+      "status": "open",
+      "scan_market_cap_usd": 193119.65,
+      "entry_price_usd": 0.0001922,
+      "quantity": 52029.13631633715,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001922,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
