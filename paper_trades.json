@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T09:15:14Z",
+  "updated_at": "2026-12-16T19:15:49Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -138,7 +138,8 @@
     "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
     "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
     "3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump",
-    "4qmKtywyDHjJFHmRWekQRdgStPPSwLnw3uDdWXBUGWgc"
+    "4qmKtywyDHjJFHmRWekQRdgStPPSwLnw3uDdWXBUGWgc",
+    "A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump"
   ],
   "positions": [
     {
@@ -3005,12 +3006,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-16T09:15:12Z",
       "entry_at": "2026-12-16T09:15:12Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 193119.65,
       "entry_price_usd": 0.0001922,
       "quantity": 52029.13631633715,
       "quote_status": "ok",
       "last_price_usd": 0.0001922,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-16T19:15:39Z",
+      "exit_price_usd": 0.0002187,
+      "realized_pnl_usd": 1.378772,
+      "realized_return_percent": 13.7877
+    },
+    {
+      "trade_id": "2026-12-16T19:15:39Z|A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump",
+      "address": "A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump",
+      "name": "Avengers Doomsday",
+      "symbol": "DOOMSDAY",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-16T19:15:39Z",
+      "entry_at": "2026-12-16T19:15:39Z",
+      "status": "open",
+      "scan_market_cap_usd": 181743.16,
+      "entry_price_usd": 0.0001842,
+      "quantity": 54288.81650380022,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001842,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
