@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T01:29:28Z",
+  "updated_at": "2026-12-17T15:35:28Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -140,7 +140,8 @@
     "3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump",
     "4qmKtywyDHjJFHmRWekQRdgStPPSwLnw3uDdWXBUGWgc",
     "A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump",
-    "CWuu9AaeRRqnFwD3gfgehN3dsd8WULWTa6VG1Pf7m9qk"
+    "CWuu9AaeRRqnFwD3gfgehN3dsd8WULWTa6VG1Pf7m9qk",
+    "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump"
   ],
   "positions": [
     {
@@ -3049,12 +3050,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-17T01:29:03Z",
       "entry_at": "2026-12-17T01:29:03Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 181531.74,
       "entry_price_usd": 0.0001813,
       "quantity": 55157.19801434087,
       "quote_status": "ok",
       "last_price_usd": 0.0001813,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-17T15:35:10Z",
+      "exit_price_usd": 0.2387,
+      "realized_pnl_usd": 13156.023166,
+      "realized_return_percent": 131560.2317
+    },
+    {
+      "trade_id": "2026-12-17T15:35:10Z|9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
+      "address": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
+      "name": "GPT Astra 6.3",
+      "symbol": "ASSTRA",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-17T15:35:10Z",
+      "entry_at": "2026-12-17T15:35:10Z",
+      "status": "open",
+      "scan_market_cap_usd": 161076.02,
+      "entry_price_usd": 0.0001674,
+      "quantity": 59737.15651135006,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001674,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
