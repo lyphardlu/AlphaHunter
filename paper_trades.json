@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T19:15:49Z",
+  "updated_at": "2026-12-17T01:29:28Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -139,7 +139,8 @@
     "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
     "3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump",
     "4qmKtywyDHjJFHmRWekQRdgStPPSwLnw3uDdWXBUGWgc",
-    "A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump"
+    "A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump",
+    "CWuu9AaeRRqnFwD3gfgehN3dsd8WULWTa6VG1Pf7m9qk"
   ],
   "positions": [
     {
@@ -3027,12 +3028,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-16T19:15:39Z",
       "entry_at": "2026-12-16T19:15:39Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 181743.16,
       "entry_price_usd": 0.0001842,
       "quantity": 54288.81650380022,
       "quote_status": "ok",
       "last_price_usd": 0.0001842,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-17T01:29:03Z",
+      "exit_price_usd": 0.0003475,
+      "realized_pnl_usd": 8.865364,
+      "realized_return_percent": 88.6536
+    },
+    {
+      "trade_id": "2026-12-17T01:29:03Z|CWuu9AaeRRqnFwD3gfgehN3dsd8WULWTa6VG1Pf7m9qk",
+      "address": "CWuu9AaeRRqnFwD3gfgehN3dsd8WULWTa6VG1Pf7m9qk",
+      "name": "Brok",
+      "symbol": "BROK",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-17T01:29:03Z",
+      "entry_at": "2026-12-17T01:29:03Z",
+      "status": "open",
+      "scan_market_cap_usd": 181531.74,
+      "entry_price_usd": 0.0001813,
+      "quantity": 55157.19801434087,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001813,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
