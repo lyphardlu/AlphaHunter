@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T23:43:16Z",
+  "updated_at": "2026-12-18T15:34:28Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -142,7 +142,8 @@
     "A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump",
     "CWuu9AaeRRqnFwD3gfgehN3dsd8WULWTa6VG1Pf7m9qk",
     "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
-    "DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump"
+    "DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump",
+    "dd8QSnJz2bfDUQp6SHqRa4kXEhUkPJ2UWLF4Y6Cpump"
   ],
   "positions": [
     {
@@ -3093,12 +3094,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-17T23:43:00Z",
       "entry_at": "2026-12-17T23:43:00Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 163912.48,
       "entry_price_usd": 0.0001629,
       "quantity": 61387.354205033764,
       "quote_status": "ok",
       "last_price_usd": 0.0001629,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-18T15:34:24Z",
+      "exit_price_usd": 1.284e-06,
+      "realized_pnl_usd": -9.921179,
+      "realized_return_percent": -99.2118
+    },
+    {
+      "trade_id": "2026-12-18T15:34:24Z|dd8QSnJz2bfDUQp6SHqRa4kXEhUkPJ2UWLF4Y6Cpump",
+      "address": "dd8QSnJz2bfDUQp6SHqRa4kXEhUkPJ2UWLF4Y6Cpump",
+      "name": "Anthropic Owes Me",
+      "symbol": "AOM",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-18T15:34:24Z",
+      "entry_at": "2026-12-18T15:34:24Z",
+      "status": "open",
+      "scan_market_cap_usd": 145134.13,
+      "entry_price_usd": 0.0001494,
+      "quantity": 66934.40428380188,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001494,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
