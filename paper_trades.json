@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T14:51:16Z",
+  "updated_at": "2026-12-19T23:14:11Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -145,7 +145,8 @@
     "DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump",
     "dd8QSnJz2bfDUQp6SHqRa4kXEhUkPJ2UWLF4Y6Cpump",
     "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump",
-    "5S4s8cp3GkMHXWjWUNdnoqURa4zVP79N1W3XHFHVwF2t"
+    "5S4s8cp3GkMHXWjWUNdnoqURa4zVP79N1W3XHFHVwF2t",
+    "As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump"
   ],
   "positions": [
     {
@@ -3159,12 +3160,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-19T14:51:09Z",
       "entry_at": "2026-12-19T14:51:09Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 115701.83,
       "entry_price_usd": 0.0001186,
       "quantity": 84317.03204047217,
       "quote_status": "ok",
       "last_price_usd": 0.0001186,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-19T23:14:07Z",
+      "exit_price_usd": 2.328e-09,
+      "realized_pnl_usd": -9.999804,
+      "realized_return_percent": -99.998
+    },
+    {
+      "trade_id": "2026-12-19T23:14:07Z|As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump",
+      "address": "As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump",
+      "name": "Christmas Asset",
+      "symbol": "CA",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-19T23:14:07Z",
+      "entry_at": "2026-12-19T23:14:07Z",
+      "status": "open",
+      "scan_market_cap_usd": 98468.78,
+      "entry_price_usd": 9.566e-05,
+      "quantity": 104536.90152623875,
+      "quote_status": "ok",
+      "last_price_usd": 9.566e-05,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
