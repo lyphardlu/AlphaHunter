@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T23:44:10Z",
+  "updated_at": "2026-12-21T18:35:13Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -148,7 +148,8 @@
     "5S4s8cp3GkMHXWjWUNdnoqURa4zVP79N1W3XHFHVwF2t",
     "As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump",
     "4bWqhZ3uZpr5XVHAj4UQEBUbPtM9icHuvxm8Fkt4B2ES",
-    "RFNW1HHByoJwBjT5z9fVXzUpNqLA6QoeLbNFqbmpump"
+    "RFNW1HHByoJwBjT5z9fVXzUpNqLA6QoeLbNFqbmpump",
+    "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump"
   ],
   "positions": [
     {
@@ -3225,12 +3226,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-20T23:44:05Z",
       "entry_at": "2026-12-20T23:44:05Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 89880.95,
       "entry_price_usd": 9.228e-05,
       "quantity": 108365.8430862592,
       "quote_status": "ok",
       "last_price_usd": 9.228e-05,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-21T18:34:48Z",
+      "exit_price_usd": 1.14e-06,
+      "realized_pnl_usd": -9.876463,
+      "realized_return_percent": -98.7646
+    },
+    {
+      "trade_id": "2026-12-21T18:34:48Z|2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump",
+      "address": "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump",
+      "name": "Santa Pepe",
+      "symbol": "SPEPE",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-21T18:34:48Z",
+      "entry_at": "2026-12-21T18:34:48Z",
+      "status": "open",
+      "scan_market_cap_usd": 155195.11,
+      "entry_price_usd": 0.0001574,
+      "quantity": 63532.40152477763,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001574,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
