@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T02:15:47Z",
+  "updated_at": "2026-12-22T16:27:58Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -150,7 +150,8 @@
     "4bWqhZ3uZpr5XVHAj4UQEBUbPtM9icHuvxm8Fkt4B2ES",
     "RFNW1HHByoJwBjT5z9fVXzUpNqLA6QoeLbNFqbmpump",
     "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump",
-    "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump"
+    "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
+    "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump"
   ],
   "positions": [
     {
@@ -3269,12 +3270,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-22T02:15:28Z",
       "entry_at": "2026-12-22T02:15:28Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 174254.03,
       "entry_price_usd": 0.0001547,
       "quantity": 64641.24111182935,
       "quote_status": "ok",
       "last_price_usd": 0.0001547,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-22T16:27:50Z",
+      "exit_price_usd": 1.28e-06,
+      "realized_pnl_usd": -9.917259,
+      "realized_return_percent": -99.1726
+    },
+    {
+      "trade_id": "2026-12-22T16:27:50Z|GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
+      "address": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
+      "name": "SANTA SWEENY",
+      "symbol": "SWEENY",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-22T16:27:50Z",
+      "entry_at": "2026-12-22T16:27:50Z",
+      "status": "open",
+      "scan_market_cap_usd": 183276.0,
+      "entry_price_usd": 0.0002181,
+      "quantity": 45850.52728106373,
+      "quote_status": "ok",
+      "last_price_usd": 0.0002181,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
