@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T16:27:58Z",
+  "updated_at": "2026-12-23T00:35:55Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -151,7 +151,8 @@
     "RFNW1HHByoJwBjT5z9fVXzUpNqLA6QoeLbNFqbmpump",
     "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump",
     "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
-    "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump"
+    "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
+    "E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump"
   ],
   "positions": [
     {
@@ -3291,12 +3292,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-22T16:27:50Z",
       "entry_at": "2026-12-22T16:27:50Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 183276.0,
       "entry_price_usd": 0.0002181,
       "quantity": 45850.52728106373,
       "quote_status": "ok",
       "last_price_usd": 0.0002181,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-23T00:35:45Z",
+      "exit_price_usd": 1.5e-06,
+      "realized_pnl_usd": -9.931224,
+      "realized_return_percent": -99.3122
+    },
+    {
+      "trade_id": "2026-12-23T00:35:45Z|E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump",
+      "address": "E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump",
+      "name": "Fraude",
+      "symbol": "FRAUDE",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-23T00:35:45Z",
+      "entry_at": "2026-12-23T00:35:45Z",
+      "status": "open",
+      "scan_market_cap_usd": 104820.05,
+      "entry_price_usd": 0.000106,
+      "quantity": 94339.62264150943,
+      "quote_status": "ok",
+      "last_price_usd": 0.000106,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
