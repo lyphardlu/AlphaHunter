@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T00:35:55Z",
+  "updated_at": "2026-12-23T16:15:47Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -152,7 +152,8 @@
     "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump",
     "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
     "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
-    "E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump"
+    "E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump",
+    "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump"
   ],
   "positions": [
     {
@@ -3313,12 +3314,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-23T00:35:45Z",
       "entry_at": "2026-12-23T00:35:45Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 104820.05,
       "entry_price_usd": 0.000106,
       "quantity": 94339.62264150943,
       "quote_status": "ok",
       "last_price_usd": 0.000106,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-23T16:15:25Z",
+      "exit_price_usd": 1.15e-06,
+      "realized_pnl_usd": -9.891509,
+      "realized_return_percent": -98.9151
+    },
+    {
+      "trade_id": "2026-12-23T16:15:25Z|12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
+      "address": "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
+      "name": "Robo Pad",
+      "symbol": "ROBO",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-23T16:15:25Z",
+      "entry_at": "2026-12-23T16:15:25Z",
+      "status": "open",
+      "scan_market_cap_usd": 88657.63,
+      "entry_price_usd": 8.983e-05,
+      "quantity": 111321.38483802738,
+      "quote_status": "ok",
+      "last_price_usd": 8.983e-05,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
