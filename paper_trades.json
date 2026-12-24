@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T16:15:47Z",
+  "updated_at": "2026-12-24T00:33:14Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -153,7 +153,8 @@
     "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
     "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
     "E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump",
-    "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump"
+    "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
+    "Kg1MSE3aiuWJk1r9ewzpBDXUhDooZ8kJz6mGL4opump"
   ],
   "positions": [
     {
@@ -3335,12 +3336,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-23T16:15:25Z",
       "entry_at": "2026-12-23T16:15:25Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 88657.63,
       "entry_price_usd": 8.983e-05,
       "quantity": 111321.38483802738,
       "quote_status": "ok",
       "last_price_usd": 8.983e-05,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-24T00:32:52Z",
+      "exit_price_usd": 1.466e-06,
+      "realized_pnl_usd": -9.836803,
+      "realized_return_percent": -98.368
+    },
+    {
+      "trade_id": "2026-12-24T00:32:52Z|Kg1MSE3aiuWJk1r9ewzpBDXUhDooZ8kJz6mGL4opump",
+      "address": "Kg1MSE3aiuWJk1r9ewzpBDXUhDooZ8kJz6mGL4opump",
+      "name": "Golden Retriephant",
+      "symbol": "GOLDPHANT",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-24T00:32:52Z",
+      "entry_at": "2026-12-24T00:32:52Z",
+      "status": "open",
+      "scan_market_cap_usd": 57632.31,
+      "entry_price_usd": 5.849e-05,
+      "quantity": 170969.39647803045,
+      "quote_status": "ok",
+      "last_price_usd": 5.849e-05,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
