@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T16:06:18Z",
+  "updated_at": "2026-12-25T00:26:38Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -155,7 +155,8 @@
     "E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump",
     "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
     "Kg1MSE3aiuWJk1r9ewzpBDXUhDooZ8kJz6mGL4opump",
-    "8GGDkv3pwmZgCoW9NvEnxJnG1ZaVxspsmQJuv8sy9MsC"
+    "8GGDkv3pwmZgCoW9NvEnxJnG1ZaVxspsmQJuv8sy9MsC",
+    "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump"
   ],
   "positions": [
     {
@@ -3379,12 +3380,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-24T16:06:10Z",
       "entry_at": "2026-12-24T16:06:10Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 191120.86,
       "entry_price_usd": 0.0001884,
       "quantity": 53078.55626326964,
       "quote_status": "ok",
       "last_price_usd": 0.0001884,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-25T00:26:16Z",
+      "exit_price_usd": 0.2766,
+      "realized_pnl_usd": 14671.528662,
+      "realized_return_percent": 146715.2866
+    },
+    {
+      "trade_id": "2026-12-25T00:26:16Z|5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump",
+      "address": "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump",
+      "name": "JESUS 1225",
+      "symbol": "JESUS",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-25T00:26:16Z",
+      "entry_at": "2026-12-25T00:26:16Z",
+      "status": "open",
+      "scan_market_cap_usd": 79642.04,
+      "entry_price_usd": 8.38e-05,
+      "quantity": 119331.74224343675,
+      "quote_status": "ok",
+      "last_price_usd": 8.38e-05,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
