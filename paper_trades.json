@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T15:30:16Z",
+  "updated_at": "2026-12-26T23:50:36Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -159,7 +159,8 @@
     "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump",
     "8e5fVf5Qn2i1oYP1Wrfgcv5zMhPDYNK4rRS4yqq8NkU8",
     "5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump",
-    "hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump"
+    "hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump",
+    "7iyigouXsmaNd1Ecd5QUQnLQ6EvE4byyBAiuyK7ppump"
   ],
   "positions": [
     {
@@ -3467,12 +3468,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-26T15:29:52Z",
       "entry_at": "2026-12-26T15:29:52Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 84180.04,
       "entry_price_usd": 8.571e-05,
       "quantity": 116672.50029168125,
       "quote_status": "ok",
       "last_price_usd": 8.571e-05,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-26T23:50:12Z",
+      "exit_price_usd": 7.36e-05,
+      "realized_pnl_usd": -1.412904,
+      "realized_return_percent": -14.129
+    },
+    {
+      "trade_id": "2026-12-26T23:50:12Z|7iyigouXsmaNd1Ecd5QUQnLQ6EvE4byyBAiuyK7ppump",
+      "address": "7iyigouXsmaNd1Ecd5QUQnLQ6EvE4byyBAiuyK7ppump",
+      "name": "Folio",
+      "symbol": "FOLIO",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-26T23:50:12Z",
+      "entry_at": "2026-12-26T23:50:12Z",
+      "status": "open",
+      "scan_market_cap_usd": 66253.16,
+      "entry_price_usd": 6.769e-05,
+      "quantity": 147732.30905599054,
+      "quote_status": "ok",
+      "last_price_usd": 6.769e-05,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
