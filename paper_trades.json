@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T16:12:19Z",
+  "updated_at": "2026-12-26T00:20:15Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -157,7 +157,8 @@
     "Kg1MSE3aiuWJk1r9ewzpBDXUhDooZ8kJz6mGL4opump",
     "8GGDkv3pwmZgCoW9NvEnxJnG1ZaVxspsmQJuv8sy9MsC",
     "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump",
-    "8e5fVf5Qn2i1oYP1Wrfgcv5zMhPDYNK4rRS4yqq8NkU8"
+    "8e5fVf5Qn2i1oYP1Wrfgcv5zMhPDYNK4rRS4yqq8NkU8",
+    "5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump"
   ],
   "positions": [
     {
@@ -3423,12 +3424,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-25T16:12:16Z",
       "entry_at": "2026-12-25T16:12:16Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 103757.9,
       "entry_price_usd": 0.0001018,
       "quantity": 98231.82711198428,
       "quote_status": "ok",
       "last_price_usd": 0.0001018,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-26T00:19:42Z",
+      "exit_price_usd": 9.837e-05,
+      "realized_pnl_usd": -0.336935,
+      "realized_return_percent": -3.3694
+    },
+    {
+      "trade_id": "2026-12-26T00:19:42Z|5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump",
+      "address": "5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump",
+      "name": "Mememas",
+      "symbol": "MEMEMAS",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-26T00:19:42Z",
+      "entry_at": "2026-12-26T00:19:42Z",
+      "status": "open",
+      "scan_market_cap_usd": 102935.17,
+      "entry_price_usd": 0.0001065,
+      "quantity": 93896.71361502347,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001065,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
