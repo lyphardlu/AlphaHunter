@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T00:20:15Z",
+  "updated_at": "2026-12-26T15:30:16Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -158,7 +158,8 @@
     "8GGDkv3pwmZgCoW9NvEnxJnG1ZaVxspsmQJuv8sy9MsC",
     "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump",
     "8e5fVf5Qn2i1oYP1Wrfgcv5zMhPDYNK4rRS4yqq8NkU8",
-    "5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump"
+    "5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump",
+    "hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump"
   ],
   "positions": [
     {
@@ -3445,12 +3446,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-26T00:19:42Z",
       "entry_at": "2026-12-26T00:19:42Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 102935.17,
       "entry_price_usd": 0.0001065,
       "quantity": 93896.71361502347,
       "quote_status": "ok",
       "last_price_usd": 0.0001065,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-26T15:29:52Z",
+      "exit_price_usd": 1.285e-06,
+      "realized_pnl_usd": -9.879343,
+      "realized_return_percent": -98.7934
+    },
+    {
+      "trade_id": "2026-12-26T15:29:52Z|hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump",
+      "address": "hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump",
+      "name": "WHO LET CHEF CRUMB COOK",
+      "symbol": "WLCCC",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-26T15:29:52Z",
+      "entry_at": "2026-12-26T15:29:52Z",
+      "status": "open",
+      "scan_market_cap_usd": 84180.04,
+      "entry_price_usd": 8.571e-05,
+      "quantity": 116672.50029168125,
+      "quote_status": "ok",
+      "last_price_usd": 8.571e-05,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
