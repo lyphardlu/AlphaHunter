@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T00:05:08Z",
+  "updated_at": "2026-12-28T19:43:10Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -162,7 +162,8 @@
     "hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump",
     "7iyigouXsmaNd1Ecd5QUQnLQ6EvE4byyBAiuyK7ppump",
     "FgtJGiG2nDThv1mFy35BGDgFtawJqw6JDaMwp4FparGh",
-    "9tTPTMuhgYRRXpGD51mLK4359YJL3aiQjFLSqCQFpump"
+    "9tTPTMuhgYRRXpGD51mLK4359YJL3aiQjFLSqCQFpump",
+    "9WLq91ir6wBp16yoTVCKzMsV4RzSDg7DoB1jWAJeaJpQ"
   ],
   "positions": [
     {
@@ -3533,12 +3534,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-28T00:04:56Z",
       "entry_at": "2026-12-28T00:04:56Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 101789.12,
       "entry_price_usd": 0.0001044,
       "quantity": 95785.44061302682,
       "quote_status": "ok",
       "last_price_usd": 0.0001044,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-28T19:42:42Z",
+      "exit_price_usd": 1.273e-06,
+      "realized_pnl_usd": -9.878065,
+      "realized_return_percent": -98.7807
+    },
+    {
+      "trade_id": "2026-12-28T19:42:42Z|9WLq91ir6wBp16yoTVCKzMsV4RzSDg7DoB1jWAJeaJpQ",
+      "address": "9WLq91ir6wBp16yoTVCKzMsV4RzSDg7DoB1jWAJeaJpQ",
+      "name": "Near is for everyone",
+      "symbol": "NIFE",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-28T19:42:42Z",
+      "entry_at": "2026-12-28T19:42:42Z",
+      "status": "open",
+      "scan_market_cap_usd": 179560.0,
+      "entry_price_usd": 0.0001807,
+      "quantity": 55340.34311012728,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001807,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
