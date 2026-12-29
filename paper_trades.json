@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T19:43:10Z",
+  "updated_at": "2026-12-29T03:05:35Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -163,7 +163,8 @@
     "7iyigouXsmaNd1Ecd5QUQnLQ6EvE4byyBAiuyK7ppump",
     "FgtJGiG2nDThv1mFy35BGDgFtawJqw6JDaMwp4FparGh",
     "9tTPTMuhgYRRXpGD51mLK4359YJL3aiQjFLSqCQFpump",
-    "9WLq91ir6wBp16yoTVCKzMsV4RzSDg7DoB1jWAJeaJpQ"
+    "9WLq91ir6wBp16yoTVCKzMsV4RzSDg7DoB1jWAJeaJpQ",
+    "7LzbZJfs4adpMmYuVDxLVEQt44xDkfnWrkwdCgP8v71"
   ],
   "positions": [
     {
@@ -3555,12 +3556,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-28T19:42:42Z",
       "entry_at": "2026-12-28T19:42:42Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 179560.0,
       "entry_price_usd": 0.0001807,
       "quantity": 55340.34311012728,
       "quote_status": "ok",
       "last_price_usd": 0.0001807,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-29T03:05:13Z",
+      "exit_price_usd": 4.205e-10,
+      "realized_pnl_usd": -9.999977,
+      "realized_return_percent": -99.9998
+    },
+    {
+      "trade_id": "2026-12-29T03:05:13Z|7LzbZJfs4adpMmYuVDxLVEQt44xDkfnWrkwdCgP8v71",
+      "address": "7LzbZJfs4adpMmYuVDxLVEQt44xDkfnWrkwdCgP8v71",
+      "name": "Mollop",
+      "symbol": "MOLLOP",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-29T03:05:13Z",
+      "entry_at": "2026-12-29T03:05:13Z",
+      "status": "open",
+      "scan_market_cap_usd": 81033.63,
+      "entry_price_usd": 7.772e-05,
+      "quantity": 128667.00977869275,
+      "quote_status": "ok",
+      "last_price_usd": 7.772e-05,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
