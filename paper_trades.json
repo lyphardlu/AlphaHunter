@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T16:56:11Z",
+  "updated_at": "2026-12-30T01:25:13Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -165,7 +165,8 @@
     "9tTPTMuhgYRRXpGD51mLK4359YJL3aiQjFLSqCQFpump",
     "9WLq91ir6wBp16yoTVCKzMsV4RzSDg7DoB1jWAJeaJpQ",
     "7LzbZJfs4adpMmYuVDxLVEQt44xDkfnWrkwdCgP8v71",
-    "8SE9fHz57BreegnWuW5Zc7CUZ9TRCVu86bToYPiGFzYG"
+    "8SE9fHz57BreegnWuW5Zc7CUZ9TRCVu86bToYPiGFzYG",
+    "kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump"
   ],
   "positions": [
     {
@@ -3599,12 +3600,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-29T16:56:08Z",
       "entry_at": "2026-12-29T16:56:08Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 86065.29,
       "entry_price_usd": 9.016e-05,
       "quantity": 110913.93078970718,
       "quote_status": "ok",
       "last_price_usd": 9.016e-05,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-30T01:25:09Z",
+      "exit_price_usd": 7.868e-05,
+      "realized_pnl_usd": -1.273292,
+      "realized_return_percent": -12.7329
+    },
+    {
+      "trade_id": "2026-12-30T01:25:09Z|kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump",
+      "address": "kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump",
+      "name": "Hogwarts",
+      "symbol": "HOGWARTS",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-30T01:25:09Z",
+      "entry_at": "2026-12-30T01:25:09Z",
+      "status": "open",
+      "scan_market_cap_usd": 179373.3,
+      "entry_price_usd": 0.0001774,
+      "quantity": 56369.78579481398,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001774,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
