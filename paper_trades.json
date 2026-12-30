@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T01:25:13Z",
+  "updated_at": "2026-12-30T16:47:42Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -166,7 +166,8 @@
     "9WLq91ir6wBp16yoTVCKzMsV4RzSDg7DoB1jWAJeaJpQ",
     "7LzbZJfs4adpMmYuVDxLVEQt44xDkfnWrkwdCgP8v71",
     "8SE9fHz57BreegnWuW5Zc7CUZ9TRCVu86bToYPiGFzYG",
-    "kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump"
+    "kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump",
+    "8m8tFypGWeSrXDPCXgDcgFWHqab5uEUrC4AQqyKGbcRG"
   ],
   "positions": [
     {
@@ -3621,12 +3622,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-30T01:25:09Z",
       "entry_at": "2026-12-30T01:25:09Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 179373.3,
       "entry_price_usd": 0.0001774,
       "quantity": 56369.78579481398,
       "quote_status": "ok",
       "last_price_usd": 0.0001774,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-30T16:47:20Z",
+      "exit_price_usd": 1.279e-06,
+      "realized_pnl_usd": -9.927903,
+      "realized_return_percent": -99.279
+    },
+    {
+      "trade_id": "2026-12-30T16:47:20Z|8m8tFypGWeSrXDPCXgDcgFWHqab5uEUrC4AQqyKGbcRG",
+      "address": "8m8tFypGWeSrXDPCXgDcgFWHqab5uEUrC4AQqyKGbcRG",
+      "name": "Mort",
+      "symbol": "MORT",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-30T16:47:20Z",
+      "entry_at": "2026-12-30T16:47:20Z",
+      "status": "open",
+      "scan_market_cap_usd": 135452.45,
+      "entry_price_usd": 0.0001493,
+      "quantity": 66979.23643670462,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001493,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
