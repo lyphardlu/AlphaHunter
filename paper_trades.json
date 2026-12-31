@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T16:47:42Z",
+  "updated_at": "2026-12-31T01:10:38Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -167,7 +167,8 @@
     "7LzbZJfs4adpMmYuVDxLVEQt44xDkfnWrkwdCgP8v71",
     "8SE9fHz57BreegnWuW5Zc7CUZ9TRCVu86bToYPiGFzYG",
     "kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump",
-    "8m8tFypGWeSrXDPCXgDcgFWHqab5uEUrC4AQqyKGbcRG"
+    "8m8tFypGWeSrXDPCXgDcgFWHqab5uEUrC4AQqyKGbcRG",
+    "8ZytPt7rN9NfjEHMKD5SCX4rkTxCzy7bc7kqoTtoycEJ"
   ],
   "positions": [
     {
@@ -3643,12 +3644,33 @@
       "invested_usd": 10.0,
       "scan_at": "2026-12-30T16:47:20Z",
       "entry_at": "2026-12-30T16:47:20Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 135452.45,
       "entry_price_usd": 0.0001493,
       "quantity": 66979.23643670462,
       "quote_status": "ok",
       "last_price_usd": 0.0001493,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2026-12-31T01:10:25Z",
+      "exit_price_usd": 4.917e-05,
+      "realized_pnl_usd": -6.706631,
+      "realized_return_percent": -67.0663
+    },
+    {
+      "trade_id": "2026-12-31T01:10:25Z|8ZytPt7rN9NfjEHMKD5SCX4rkTxCzy7bc7kqoTtoycEJ",
+      "address": "8ZytPt7rN9NfjEHMKD5SCX4rkTxCzy7bc7kqoTtoycEJ",
+      "name": "Anon",
+      "symbol": "ANON",
+      "invested_usd": 10.0,
+      "scan_at": "2026-12-31T01:10:25Z",
+      "entry_at": "2026-12-31T01:10:25Z",
+      "status": "open",
+      "scan_market_cap_usd": 122765.23,
+      "entry_price_usd": 0.0001158,
+      "quantity": 86355.78583765113,
+      "quote_status": "ok",
+      "last_price_usd": 0.0001158,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
