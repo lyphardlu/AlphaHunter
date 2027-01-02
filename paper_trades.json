@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-02T01:23:19Z",
+  "updated_at": "2027-01-02T15:58:09Z",
   "seen_addresses": [
     "A2uS1HkLjLuLJew9V2J6igVPbHPLBvXCPLJsNFtPggJk",
     "CeVe2NXTuKmdD5uPVAQwd5Lv84dgnRCQ2qJFDmZoEvMo",
@@ -172,7 +172,8 @@
     "5LjoYe1qQHfPYHXTRix6wkCg8qM5rfPVswCED4wupump",
     "7MdSrk5qEBmfLwnbxypMJWc93aYirPhQXXnQvc2dpump",
     "3HknjkZTQn6LcL4Hh3t6R556xkEc3QhBByWdpFc5Gk9X",
-    "8ZgGtJ9B6Kz4xRKMTNYTyK2H7VLVAXALHjr4kH2Gpump"
+    "8ZgGtJ9B6Kz4xRKMTNYTyK2H7VLVAXALHjr4kH2Gpump",
+    "9DBbQw8dUwRbrHMJP1ifDfmWcgRJ5KHsNHGH8g7Xpump"
   ],
   "positions": [
     {
@@ -3753,12 +3754,33 @@
       "invested_usd": 10.0,
       "scan_at": "2027-01-02T01:22:58Z",
       "entry_at": "2027-01-02T01:22:58Z",
-      "status": "open",
+      "status": "closed",
       "scan_market_cap_usd": 58247.57,
       "entry_price_usd": 5.917e-05,
       "quantity": 169004.56312320434,
       "quote_status": "ok",
       "last_price_usd": 5.917e-05,
+      "unrealized_pnl_usd": 0.0,
+      "unrealized_return_percent": 0.0,
+      "exit_at": "2027-01-02T15:57:47Z",
+      "exit_price_usd": 1.133e-06,
+      "realized_pnl_usd": -9.808518,
+      "realized_return_percent": -98.0852
+    },
+    {
+      "trade_id": "2027-01-02T15:57:47Z|9DBbQw8dUwRbrHMJP1ifDfmWcgRJ5KHsNHGH8g7Xpump",
+      "address": "9DBbQw8dUwRbrHMJP1ifDfmWcgRJ5KHsNHGH8g7Xpump",
+      "name": "Teneo Protocol",
+      "symbol": "TENEO",
+      "invested_usd": 10.0,
+      "scan_at": "2027-01-02T15:57:47Z",
+      "entry_at": "2027-01-02T15:57:47Z",
+      "status": "open",
+      "scan_market_cap_usd": 52947.12,
+      "entry_price_usd": 5.402e-05,
+      "quantity": 185116.62347278785,
+      "quote_status": "ok",
+      "last_price_usd": 5.402e-05,
       "unrealized_pnl_usd": 0.0,
       "unrealized_return_percent": 0.0
     }
